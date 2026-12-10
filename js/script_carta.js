@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   const grid = document.querySelector(".grid");
-  const img = ["vida.jpg", "vida2.jpg", "vida3.jpg", "vida4.jpg", "vida5.jpg", "vida6.jpg","vida7.jpeg", 'vida8.jpg', 'vida9.jpg', "vida10.jpeg", ];
+  const img = ["vida.jpg", "vida2.jpg", "vida3.jpg", "vida4.jpg", "vida5.jpg", "vida6.jpg","vida7.jpeg", 'vida8.jpg', 'vida9.jpg', "vida10.jpeg", "vida11.jpeg", ];
   const veces = 1000;
   const imagenes = Array(veces).fill(img).flat();
 
