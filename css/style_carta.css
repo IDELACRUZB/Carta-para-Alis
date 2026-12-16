@@ -120,8 +120,8 @@ a{
     .visor-pdf {
         top: 14%;
         height: calc(100dvh - 105px);
-        left: 5%;
-        width: 90%;
+        left: 2.5%;
+        width: 95%;
     }
 
     .top-bar {
